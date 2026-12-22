@@ -22,10 +22,10 @@ I'm learning security from zero and sharing the process: practical tools, Brazil
 #### Writing
 
 <!-- BLOG-POST-LIST:START -->
-- [The 'hackpocalypse' is trending. I'm learning cybersecurity anyway.](https://0x52r.github.io/posts/the-hackpocalypse-is-trending/)
+- [The &#39;hackpocalypse&#39; is trending. I&#39;m learning cybersecurity anyway.](https://0x52r.github.io/posts/the-hackpocalypse-is-trending/)
 - [How to spot a phishing link in 30 seconds](https://0x52r.github.io/posts/how-to-spot-a-phishing-link-in-30-seconds/)
 - [I built a phishing-link analyzer in one day](https://0x52r.github.io/posts/i-built-a-phishing-link-analyzer-in-one-day/)
-- [0x52 = 'R': learning cybersecurity from zero, in public](https://0x52r.github.io/posts/learning-cybersecurity-from-zero/)
+- [0x52 = &#39;R&#39;: learning cybersecurity from zero, in public](https://0x52r.github.io/posts/learning-cybersecurity-from-zero/)
 <!-- BLOG-POST-LIST:END -->
 
 #### Stats
