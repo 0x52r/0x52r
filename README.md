@@ -42,6 +42,7 @@ In review:
 #### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [phish-or-not is now on the web: paste a link, get a verdict](https://0x52r.is-a.dev/posts/phish-or-not-is-now-on-the-web/)
 - [The &#39;hackpocalypse&#39; is trending. I&#39;m learning cybersecurity anyway.](https://0x52r.is-a.dev/posts/the-hackpocalypse-is-trending/)
 - [How to spot a phishing link in 30 seconds](https://0x52r.is-a.dev/posts/how-to-spot-a-phishing-link-in-30-seconds/)
 - [I built a phishing-link analyzer in one day](https://0x52r.is-a.dev/posts/i-built-a-phishing-link-analyzer-in-one-day/)
