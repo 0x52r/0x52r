@@ -6,14 +6,14 @@ I'm learning security from zero and sharing the process: practical tools, Brazil
 
 #### Active projects
 
-- [phish-or-not](https://github.com/0x52r/phish-or-not) — analyzes suspicious links and explains phishing signals in plain English and Portuguese.
+- [phish-or-not](https://github.com/0x52r/phish-or-not) — analyzes suspicious links and explains phishing signals in plain English and Portuguese. [Live web version](https://phish-or-not-0x52r.vercel.app)
 - [0x52r.is-a.dev](https://0x52r.is-a.dev) — cybersecurity learning notes, tutorials, and project write-ups.
-- [MCP Guardian fork](https://github.com/0x52r/mcp-guardian) — studying local-first security inventory and configuration change review.
+- [mcp-guardian](https://github.com/clauberson/mcp-guardian) — contributing upstream to local-first security inventory and configuration change review.
 
 #### Currently
 
-- **phish-or-not** v0.3.1 shipped (more Brazilian brands, `--json` output, packaging); next is a shareable web version
-- Contributing focused PRs upstream, now on offensive / red-team tooling (ARTEX, PyRIT, Atomic Red Team)
+- **phish-or-not** v0.4 shipped — shareable web version live: paste a link, get a verdict
+- Contributing focused PRs upstream (mcp-guardian, ARTEX), now on offensive / red-team tooling (PyRIT, Atomic Red Team)
 - Writing bilingual notes as I learn
 
 #### Open-source contributions
@@ -23,6 +23,8 @@ Merged upstream:
 - **[Sherlock](https://github.com/sherlock-project/sherlock)** — added TabNews, a Brazilian dev community, as an official OSINT target. [![PR state](https://img.shields.io/github/pulls/detail/state/sherlock-project/sherlock/3347?style=flat-square&label=PR)](https://github.com/sherlock-project/sherlock/pull/3347)
 - **[Maigret](https://github.com/soxoj/maigret)** — added TabNews with a cheap 200/404 HEAD check. [![PR state](https://img.shields.io/github/pulls/detail/state/soxoj/maigret/3838?style=flat-square&label=PR)](https://github.com/soxoj/maigret/pull/3838)
 - **[mcp-guardian](https://github.com/clauberson/mcp-guardian)** — reject non-regular input files instead of blocking forever on FIFOs. [![PR state](https://img.shields.io/github/pulls/detail/state/clauberson/mcp-guardian/70?style=flat-square&label=PR)](https://github.com/clauberson/mcp-guardian/pull/70)
+- **[mcp-guardian](https://github.com/clauberson/mcp-guardian)** — interop conformance vectors, aggregate-only `--json` status output, and a data-protection threat-to-control matrix. [![PR 71](https://img.shields.io/github/pulls/detail/state/clauberson/mcp-guardian/71?style=flat-square&label=PR%2071)](https://github.com/clauberson/mcp-guardian/pull/71) [![PR 72](https://img.shields.io/github/pulls/detail/state/clauberson/mcp-guardian/72?style=flat-square&label=PR%2072)](https://github.com/clauberson/mcp-guardian/pull/72) [![PR 73](https://img.shields.io/github/pulls/detail/state/clauberson/mcp-guardian/73?style=flat-square&label=PR%2073)](https://github.com/clauberson/mcp-guardian/pull/73)
+- **[ARTEX](https://github.com/BaaRai/ARTEX)** — CVSS 3.1 vector and computed score on findings. [![PR 2106](https://img.shields.io/github/pulls/detail/state/BaaRai/ARTEX/2106?style=flat-square&label=PR%202106)](https://github.com/BaaRai/ARTEX/pull/2106)
 - **[secator](https://github.com/freelabz/secator)** — fix `Thread` with no target raising `TypeError` on `join()`. [![PR state](https://img.shields.io/github/pulls/detail/state/freelabz/secator/1958?style=flat-square&label=PR)](https://github.com/freelabz/secator/pull/1958)
 - **[is-a-dev](https://github.com/is-a-dev/register)** — registered `0x52r.is-a.dev` for the blog. [![PR state](https://img.shields.io/github/pulls/detail/state/is-a-dev/register/66981?style=flat-square&label=PR)](https://github.com/is-a-dev/register/pull/66981)
 - **[is-a-dev](https://github.com/is-a-dev/register)** — GitHub Pages domain-verification TXT for `0x52r.is-a.dev`. [![PR state](https://img.shields.io/github/pulls/detail/state/is-a-dev/register/67503?style=flat-square&label=PR)](https://github.com/is-a-dev/register/pull/67503)
@@ -33,7 +35,8 @@ In review:
 - **[PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)** — JWT `x5c`/`x5u` header injection, lab-validated. [![PR state](https://img.shields.io/github/pulls/detail/state/swisskyrepo/PayloadsAllTheThings/894?style=flat-square&label=PR)](https://github.com/swisskyrepo/PayloadsAllTheThings/pull/894)
 - **[Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)** — first Linux test for T1518 Software Discovery, container-validated. [![PR state](https://img.shields.io/github/pulls/detail/state/redcanaryco/atomic-red-team/3541?style=flat-square&label=PR)](https://github.com/redcanaryco/atomic-red-team/pull/3541)
 - **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** — LambdaTest credential detector. [![PR state](https://img.shields.io/github/pulls/detail/state/trufflesecurity/trufflehog/5750?style=flat-square&label=PR)](https://github.com/trufflesecurity/trufflehog/pull/5750)
-- **[ARTEX](https://github.com/BaaRai/ARTEX)** — objective templates, compact prompt profile, CVSS 3.1 scoring, scenario presets and multi-target campaigns. [![PR 2104](https://img.shields.io/github/pulls/detail/state/BaaRai/ARTEX/2104?style=flat-square&label=PR%202104)](https://github.com/BaaRai/ARTEX/pull/2104) [![PR 2105](https://img.shields.io/github/pulls/detail/state/BaaRai/ARTEX/2105?style=flat-square&label=PR%202105)](https://github.com/BaaRai/ARTEX/pull/2105) [![PR 2106](https://img.shields.io/github/pulls/detail/state/BaaRai/ARTEX/2106?style=flat-square&label=PR%202106)](https://github.com/BaaRai/ARTEX/pull/2106) [![PR 2108](https://img.shields.io/github/pulls/detail/state/BaaRai/ARTEX/2108?style=flat-square&label=PR%202108)](https://github.com/BaaRai/ARTEX/pull/2108) [![PR 2109](https://img.shields.io/github/pulls/detail/state/BaaRai/ARTEX/2109?style=flat-square&label=PR%202109)](https://github.com/BaaRai/ARTEX/pull/2109)
+- **[mcp-guardian](https://github.com/clauberson/mcp-guardian)** — negative wire-framing cases and authorization denial/replay/expiry fixtures. [![PR 74](https://img.shields.io/github/pulls/detail/state/clauberson/mcp-guardian/74?style=flat-square&label=PR%2074)](https://github.com/clauberson/mcp-guardian/pull/74) [![PR 75](https://img.shields.io/github/pulls/detail/state/clauberson/mcp-guardian/75?style=flat-square&label=PR%2075)](https://github.com/clauberson/mcp-guardian/pull/75)
+- **[ARTEX](https://github.com/BaaRai/ARTEX)** — objective templates, compact prompt profile, scenario presets and multi-target campaigns. [![PR 2104](https://img.shields.io/github/pulls/detail/state/BaaRai/ARTEX/2104?style=flat-square&label=PR%202104)](https://github.com/BaaRai/ARTEX/pull/2104) [![PR 2105](https://img.shields.io/github/pulls/detail/state/BaaRai/ARTEX/2105?style=flat-square&label=PR%202105)](https://github.com/BaaRai/ARTEX/pull/2105) [![PR 2108](https://img.shields.io/github/pulls/detail/state/BaaRai/ARTEX/2108?style=flat-square&label=PR%202108)](https://github.com/BaaRai/ARTEX/pull/2108) [![PR 2109](https://img.shields.io/github/pulls/detail/state/BaaRai/ARTEX/2109?style=flat-square&label=PR%202109)](https://github.com/BaaRai/ARTEX/pull/2109)
 
 #### Tech
 
