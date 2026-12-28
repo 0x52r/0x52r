@@ -28,10 +28,10 @@ Merged upstream:
 - **[secator](https://github.com/freelabz/secator)** — fix `Thread` with no target raising `TypeError` on `join()`. [![PR state](https://img.shields.io/github/pulls/detail/state/freelabz/secator/1958?style=flat-square&label=PR)](https://github.com/freelabz/secator/pull/1958)
 - **[is-a-dev](https://github.com/is-a-dev/register)** — registered `0x52r.is-a.dev` for the blog. [![PR state](https://img.shields.io/github/pulls/detail/state/is-a-dev/register/66981?style=flat-square&label=PR)](https://github.com/is-a-dev/register/pull/66981)
 - **[is-a-dev](https://github.com/is-a-dev/register)** — GitHub Pages domain-verification TXT for `0x52r.is-a.dev`. [![PR state](https://img.shields.io/github/pulls/detail/state/is-a-dev/register/67503?style=flat-square&label=PR)](https://github.com/is-a-dev/register/pull/67503)
+- **[microsoft/PyRIT](https://github.com/microsoft/PyRIT)** — unit tests for the unicode-smuggling primitives. [![PR state](https://img.shields.io/github/pulls/detail/state/microsoft/PyRIT/5517?style=flat-square&label=PR)](https://github.com/microsoft/PyRIT/pull/5517)
 
 In review:
 
-- **[microsoft/PyRIT](https://github.com/microsoft/PyRIT)** — unit tests for the unicode-smuggling primitives. [![PR state](https://img.shields.io/github/pulls/detail/state/microsoft/PyRIT/5517?style=flat-square&label=PR)](https://github.com/microsoft/PyRIT/pull/5517)
 - **[PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)** — JWT `x5c`/`x5u` header injection, lab-validated. [![PR state](https://img.shields.io/github/pulls/detail/state/swisskyrepo/PayloadsAllTheThings/894?style=flat-square&label=PR)](https://github.com/swisskyrepo/PayloadsAllTheThings/pull/894)
 - **[Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)** — first Linux test for T1518 Software Discovery, container-validated. [![PR state](https://img.shields.io/github/pulls/detail/state/redcanaryco/atomic-red-team/3541?style=flat-square&label=PR)](https://github.com/redcanaryco/atomic-red-team/pull/3541)
 - **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** — LambdaTest credential detector. [![PR state](https://img.shields.io/github/pulls/detail/state/trufflesecurity/trufflehog/5750?style=flat-square&label=PR)](https://github.com/trufflesecurity/trufflehog/pull/5750)
